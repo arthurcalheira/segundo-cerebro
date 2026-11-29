@@ -2,13 +2,14 @@
 
 ## Agora
 
-Atualizado em 27/11/2026, à noite, pelo Gerente (no OpenBot da VPS desde 27/10). O dia está em [[2026-11-27]] (só promoções e catálogo; nada subiu).
+Atualizado em 28/11/2026, à noite, pelo Gerente (no OpenBot da VPS desde 27/10). O dia está em [[2026-11-28]] (Stories trocados para o @fran.calheira; vitrine de upgrade construída e aprovada pelo QA, esperando duas respostas dela; nada subiu).
 
 - **No ar** (`b21a41e4`, 25/11; três deploys no dia, todos da busca do Story pela foto; em 24/11, sete: fila sem teto ao adicionar à mão, catálogo completo por arquivo, texto dos últimos minutos da fila, a caixa da loja no exemplo da Mensagem e na IA). **Vitrines separadas dos números, fases 1, 2 e 3** ([[2026-11-16-vitrines-separadas-dos-numeros-e-bento]]): a assinante escolhe entre vitrines, e várias vitrines podem usar o mesmo número. Termos de uso e Política de cookies na versão de 17/11. Falta a fase 4 (trocar o número de uma vitrine, descida de plano, apagar vitrine).
 - **Lançamentos da Riachuelo** ([[2026-11-17-lancamentos-da-riachuelo-e-lojix-no-dia]]): no ar desde 17/11, ~23h50, com leitor próprio do Gerente, sem disfarce. Carga completa em 18/11 (todas as novidades femininas: ~1.540 peças, quase todas com foto); a Infra lê as 2 primeiras páginas de hora em hora; a releitura completa de domingo, 3h, não rodou em 22/11 (a última é de 18/11). A Renner entra pelo catálogo por arquivo (em correção).
 - **Stories, mídias e vídeo:** no ar desde 18/11, ~7h. A mídia usada num story se guarda sozinha em "Minhas mídias", e o story feito de um vídeo guardado ficou com mais qualidade.
 - **Lojix:** desligada desde 21/11, 16h10, com o ok dela: o banner da home da Farm seguia abrindo a Lojix dias depois da live (acabou às 23h55 de 19/11). Nenhuma peça tem o selo; o registro da Lojix 6 fica aberto no painel, sem efeito. O Gerente religa no dia da próxima live (data ainda não anunciada). A regra do banner não muda (decisão dela, 17/11).
-- **Stories na @frannocloset:** "quero" e publicação ligados desde 07/11, e os stories saem pela fila. O teste do "quero" de outra conta e do destaque ainda não foi feito.
+- **Stories no @fran.calheira desde 28/11** ([[2026-11-28-stories-no-fran-calheira-e-vitrine-de-upgrade]]; antes @frannocloset): token novo, perfil trocado no servidor, aviso de respostas ligado na Meta e a automação "QUERO" de sempre copiada e ligada no ManyChat do perfil. Fila vazia, nada publicado; falta o 1º teste real e a renovação automática do token (ID e chave do app da Meta).
+- **Vitrine de upgrade** (pedido dela, 28/11): funções do Atelier à vista para todas, com cadeado, selo do plano e "Quero o <plano>". `claude/funcoes-bloqueadas` `a07329d3`, QA aprovado com ressalvas; não sobe antes das respostas dela sobre o atendimento prioritário e a cortesia.
 - **Catálogo da Renner e da Riachuelo pela fila do robô da Fran:** no ar desde 14/11, atualizado de hora em hora desde 17/11, só nos Stories dela. Cupons de fora (ela: "não precisa", 23/11).
 - **Catálogo completo da Renner e da Riachuelo pelo arquivo do leitor dela** ([[2026-11-23-catalogo-completo-por-arquivo-e-telegram-lendo]]): no ar desde 24/11, madrugada, com o freio de saídas em massa e soltura só depois da coleta inteira. Renner ~8.900 e Riachuelo ~5.600 peças à venda; resolve os lançamentos da Renner. Falta ela liberar os comandos do catálogo no servidor.
 - **Conjuntos:** falta só a 3ª conta, com uma edição aberta na tela e o número desconectado.
@@ -21,13 +22,14 @@ Atualizado em 27/11/2026, à noite, pelo Gerente (no OpenBot da VPS desde 27/10)
 
 ## Próximo
 
+00. **Com ela, segura deploy:** o que o atendimento prioritário do Atelier promete (ou tirar) e a cortesia ir para `/assinar` na vitrine de upgrade. Depois: ajustes à Engenharia, QA, cópia de teste e produção. **Também com ela:** o 1º story de teste no @fran.calheira (ok para publicar); o ID e a chave do app da Meta para o token; estender ou não a cortesia do Atelier da Dani.
 0. **Gerente:** pôr a Infra para vigiar arquivo velho do catálogo e rever as rotinas antigas dos lançamentos da Riachuelo (pausadas em 24/11; religar se o arquivo dela falhar por muito tempo). Conferir as propostas do Telegram na Abertura e no Fechamento. Investigar por que o aviso "Pagamento recusado" no celular não ficou registrado. Tarefa pequena à Engenharia 2 com as ressalvas dos lançamentos. Telegram com 10 propostas abertas, não conferidas em 25/11. Achadinhos de Natal: fim às 8h30 vence antes da rotina das quintas (9h); mudar o fim ou o horário antes de 03/12.
 0b. **Com ela:** baixar para ~80% o limite de "catálogo completo" do leitor da Riachuelo (descarta coletas na Black Friday, 27/11); as fotos das lojas para o Story pela foto (Riachuelo pelo leitor do Gerente de madrugada; Renner pelo leitor dela, com o acesso ao painel onde ele roda); rodar a linha que libera os comandos do catálogo; a assinante que cancelou o anual (mensagem com 30 dias grátis, aviso de grupo pequeno no painel); promoção por categoria na Renner e na Riachuelo, se quiser; abrir uma peça da Renner no celular e dizer se a foto aparece; a data da próxima live da Lojix.
 1. **Gerente:** religar a Lojix no dia da próxima live da Farm; acompanhar a Jéssica (voltou a enviar em 23/11) e a Dani.
 2. **Com ela** ([[pendencias]], "De 17/11"): o prazo de 14 dias dos lançamentos.
 3. **Gerente:** fase 4 das vitrines à Engenharia, depois das mídias, com as ressalvas do QA; QA da `claude/deploy-healthcheck`; conferir a 2ª vitrine num número numa conta de teste.
 4. **Gerente:** de qual conta é o 4º número ativo no automático; vigiar as fotos do Drive; tarefa pequena à Engenharia 2 para os 2 testes de `deploy-files` que falham no `master`; busca real pela tela com uma foto da Fran e um vídeo do iPhone no Story pela foto; rever a 3ª conta do conjunto.
-5. **Com ela** ([[pendencias]], "De 14/11" a "De 07/11"): ~20 fotos variadas para medir de novo o Story pela foto; a faixa escura atrás do texto do modelo Geral, quando ela liberar a pergunta. **Gerente:** testar o "quero" de outra conta e o destaque.
+5. **Com ela** ([[pendencias]], "De 14/11" a "De 07/11"): ~20 fotos variadas para medir de novo o Story pela foto; a faixa escura atrás do texto do modelo Geral, quando ela liberar a pergunta. **Gerente:** testar o "quero" de outra conta e o destaque (agora no @fran.calheira).
 6. **Antes de janeiro:** resolver a renovação do token do Instagram.
 7. **Com ela** ([[pendencias]], "De 05/11"): os 10% nas vitrines; a geral e a Vitrine da Dani; o nome da criadora nas versões antigas dos Termos e da Privacidade.
 8. **Gerente:** tirar os nomes à mão do EXTRA10 quando o banner mudar; ver uma mensagem real da Dani; conferir no ManyChat a data da primeira cobrança do Pro e lembrá-la antes.
@@ -52,6 +54,7 @@ Atualizado em 27/11/2026, à noite, pelo Gerente (no OpenBot da VPS desde 27/10)
 
 ## Decisões
 
+- 28/11: [[2026-11-28-stories-no-fran-calheira-e-vitrine-de-upgrade]].
 - 25/11: [[2026-11-25-story-pela-foto-com-fotos-das-lojas]].
 - 17/11: [[2026-11-17-lancamentos-da-riachuelo-e-lojix-no-dia]].
 - 16/11: [[2026-11-16-vitrines-separadas-dos-numeros-e-bento]].
