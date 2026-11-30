@@ -283,7 +283,7 @@ Levantado em 09/10/2026 do `STATE.md` e do `PRODUCT.md` do projeto (commit `ff62
 
 ## De 28/10
 
-- [ ] **Assinantes da tabela 3 até 30/11:** pagam mais que quem assina agora (Essencial R$ 179,90 contra R$ 119,90) e só chegam à Black Friday cancelando e assinando de novo ou trocando a periodicidade. Ela decide se passam à tabela 4 (recomendação do Gerente: sim, depois de contar quantas são). Fonte: achado do QA, noite de 27/10 ([[2026-10-28]]).
+- [x] ~~**Assinantes da tabela 3 até 30/11:**~~ Sem efeito em 30/11: contado no banco, nenhuma assinatura na tabela 3 (as ativas estão na tabela 4) ([[2026-11-30]]). Texto de antes: pagam mais que quem assina agora (Essencial R$ 179,90 contra R$ 119,90) e só chegam à Black Friday cancelando e assinando de novo ou trocando a periodicidade. Ela decide se passam à tabela 4 (recomendação do Gerente: sim, depois de contar quantas são). Fonte: achado do QA, noite de 27/10 ([[2026-10-28]]).
 
 ## De 25/10
 
