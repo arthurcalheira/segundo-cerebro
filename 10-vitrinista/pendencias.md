@@ -157,7 +157,7 @@ Levantado em 09/10/2026 do `STATE.md` e do `PRODUCT.md` do projeto (commit `ff62
 
 - [ ] **Fotos da Riachuelo para o Story pela foto** ([[2026-11-25-story-pela-foto-com-fotos-das-lojas]]): o Gerente roda o leitor de lançamentos dele de madrugada, devagar e sem disfarce, só para salvar as fotos na pasta do servidor (recomendação: sim). Responsável: ela decide.
 - [ ] **Fotos da Renner para o Story pela foto:** o site recusa o servidor; precisa ser no leitor dela, no outro servidor. Ela passa ao Gerente o acesso ao painel onde ele roda (entrando ela mesma na tela de login aberta no navegador do OpenBot) ou pede a mudança a quem cuida dele, com as instruções da conversa de 25/11. Responsável: ela.
-- [ ] **Dress To Friday "só hoje":** botão aprovado pelo Gerente em 25/11 sem data de fim; encerrar quando o banner sair. Responsável: Gerente.
+- [x] **Dress To Friday "só hoje":** botão aprovado pelo Gerente em 25/11 sem data de fim; encerrar quando o banner sair. Responsável: Gerente. **Feito sozinho em 01/12, 7h43:** o banner saiu e os botões da Dress To Friday foram encerrados pelo sistema.
 
 ## De 24/11
 
