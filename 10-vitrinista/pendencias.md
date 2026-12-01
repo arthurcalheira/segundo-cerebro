@@ -135,10 +135,15 @@ Levantado em 09/10/2026 do `STATE.md` e do `PRODUCT.md` do projeto (commit `ff62
 - [x] **Botão "Zumzum 50% OFF":** (05/11: criado pela opção "Sem cupom", até 12/11, [[2026-11-05-promocao-sem-cupom]].) não aparece sozinho. Pergunta do Gerente: pedir à Engenharia a opção "desconto no preço, sem cupom" na promoção à mão (recomendação: sim, serve a outras liquidações sem cupom). Fonte: conversa de 03/11.
 - [ ] **Modelos com `farm[…]` e frete escrito à mão:** um "R$ 399" escrito à mão num bloco `farm[…]` sairia na peça da Fábula (mínimo R$ 198). Só uma consulta ao banco da produção diz se alguma conta escreveu assim; o Gerente não tem esse acesso. Fonte: QA, 03/11.
 
+## De 30/11
+
+- [ ] **1ª troca real da cortesia na Stripe** ([[2026-11-30-cortesia-troca-sozinha]]): a troca só foi testada com a Stripe simulada. Na 1ª troca de verdade, conferir que a cortesia saiu, que sobrou uma assinatura viva e que não houve cobrança dupla. Responsável: Gerente.
+- [ ] **Número de assinante desconectado de novo** (conta `4574af36`, desde 29/11, 12h40; teste grátis até 04/12): o Gerente escreveu a mensagem pedindo para reconectar pelo QR; quem envia é ela. Responsável: ela.
+
 ## De 28/11
 
-- [ ] **Atendimento prioritário do Atelier** ([[2026-11-28-stories-no-fran-calheira-e-vitrine-de-upgrade]]): dizer o que ele promete de verdade (hoje repete o WhatsApp que todas têm) ou tirar o item. Segura o deploy da vitrine de upgrade. Responsável: ela.
-- [ ] **Cortesia na vitrine de upgrade:** quem está em cortesia e toca em "Quero o…" vai para `/assinar` com o plano escolhido? Recomendação do Gerente: sim. Segura o deploy. Responsável: ela.
+- [x] ~~**Atendimento prioritário do Atelier**~~ (30/11: mantém o texto, [[2026-11-30-cortesia-troca-sozinha]]) ([[2026-11-28-stories-no-fran-calheira-e-vitrine-de-upgrade]]): dizer o que ele promete de verdade (hoje repete o WhatsApp que todas têm) ou tirar o item. Segura o deploy da vitrine de upgrade. Responsável: ela.
+- [x] ~~**Cortesia na vitrine de upgrade:**~~ (30/11: vai a `/assinar`, e a cortesia troca sozinha por plano maior; no ar, [[2026-11-30-cortesia-troca-sozinha]]) quem está em cortesia e toca em "Quero o…" vai para `/assinar` com o plano escolhido? Recomendação do Gerente: sim. Segura o deploy. Responsável: ela.
 - [ ] **1º teste do "QUERO" no @fran.calheira:** story na fila (com o ok dela para publicar) e "quero" de outra conta. Responsável: ela e o Gerente.
 - [ ] **Renovação do token dos Stories do @fran.calheira:** pôr no servidor o ID e a chave secreta do app da Meta (o Gerente pega pelo navegador quando ela quiser). Vence em ~60 dias. Responsável: ela libera, o Gerente faz.
 - [ ] **Cortesia do Atelier da Dani acabou em 27/11:** estender ou não. Responsável: ela.
