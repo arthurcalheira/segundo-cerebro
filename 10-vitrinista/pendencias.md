@@ -135,6 +135,10 @@ Levantado em 09/10/2026 do `STATE.md` e do `PRODUCT.md` do projeto (commit `ff62
 - [x] **Botão "Zumzum 50% OFF":** (05/11: criado pela opção "Sem cupom", até 12/11, [[2026-11-05-promocao-sem-cupom]].) não aparece sozinho. Pergunta do Gerente: pedir à Engenharia a opção "desconto no preço, sem cupom" na promoção à mão (recomendação: sim, serve a outras liquidações sem cupom). Fonte: conversa de 03/11.
 - [ ] **Modelos com `farm[…]` e frete escrito à mão:** um "R$ 399" escrito à mão num bloco `farm[…]` sairia na peça da Fábula (mínimo R$ 198). Só uma consulta ao banco da produção diz se alguma conta escreveu assim; o Gerente não tem esse acesso. Fonte: QA, 03/11.
 
+## De 07/12
+
+- [ ] **Recarregar créditos no Juice para a nova proposta da página de vendas** ([[2026-12-07-juice-e-repaginada-landing]]): após as 2 propostas livres recusadas, o saldo ficou em US$ 0,57 (mínimo ~US$ 0,85). Assim que ela recarregar e avisar (e dizer se quer incluir o logo atual ou evitar algo das anteriores), o Gerente gera a proposta mantendo a paleta de cores atual e incluindo Fábula e FARM Etc. Responsável: ela, depois Gerente.
+
 ## De 30/11
 
 - [ ] **1ª troca real da cortesia na Stripe** ([[2026-11-30-cortesia-troca-sozinha]]): a troca só foi testada com a Stripe simulada. Na 1ª troca de verdade, conferir que a cortesia saiu, que sobrou uma assinatura viva e que não houve cobrança dupla. Responsável: Gerente.
